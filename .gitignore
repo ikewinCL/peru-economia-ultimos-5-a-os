@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.env
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Data
+/data/raw/
+/data/processed/
+/charts/
+/assets/*.png
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+
+# Núcleo de ciencia de datos
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+
+# Visualización
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.18
+
+# App
+streamlit>=1.40
+
+# Utilidades
+python-dateutil>=2.8
+openpyxl>=3.1
