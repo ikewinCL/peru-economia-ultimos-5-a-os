@@ -15,7 +15,7 @@ st.markdown(
     """
 )
 
-PROC = 'data/processed/indicadores_peru.csv'
+PROC = 'data/processed/indicadores_per.csv'
 
 if not os.path.exists(PROC):
     st.info('No se encontró el dataset procesado. Intentando descargar desde la API del Banco Mundial…')
